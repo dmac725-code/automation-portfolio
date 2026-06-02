@@ -1,0 +1,5 @@
+# Python dependencies for automation-portfolio
+# Install with:  pip install -r requirements.txt
+
+pandas>=2.0      # data processing (demo-1 cleanup, demo-3 weekly report)
+openpyxl>=3.1    # read/write Excel .xlsx files (e.g. clean_contacts.xlsx)

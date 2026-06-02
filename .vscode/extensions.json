@@ -1,0 +1,19 @@
+{
+  // Recommended extensions for this project.
+  // VS Code will prompt to install these when the folder is opened.
+  // (Extensions view -> "Show Recommended Extensions" to see them anytime.)
+  "recommendations": [
+    // Core: Python + data automation
+    "ms-python.python",              // Run/debug Python, autocomplete, linting (includes Pylance)
+    "ms-toolsai.jupyter",            // Run pandas code in cells, view tables inline
+    "ms-toolsai.datawrangler",       // Visual CSV/DataFrame cleanup that writes pandas code for you
+    "mechatroner.rainbow-csv",       // Color-code CSV columns + SQL-like queries on CSV files
+
+    // Client-facing docs
+    "streetsidesoftware.code-spell-checker", // Catch typos in README and *_summary.md files
+
+    // Grow into these
+    "eamodio.gitlens",               // Visual git history — helpful while learning git
+    "humao.rest-client"              // Test API calls inside VS Code (for API-integration work)
+  ]
+}
